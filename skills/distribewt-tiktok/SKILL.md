@@ -1,6 +1,6 @@
 ---
 name: distribewt-tiktok-slideshows
-description: Steer Distribewt's hosted marketing agent through its MCP server: check what it will post, veto or stop a post, pause it, change settings, or make a TikTok slideshow or Instagram carousel by hand. Use when the user asks Claude Code about their Distribewt agent, its posts or its queue, or to make, approve or schedule app slideshows or carousels.
+description: "Steer Distribewt's hosted marketing agent through its MCP server: check what it will post, veto or stop a post, pause it, change settings, or make a TikTok slideshow or Instagram carousel by hand. Use when the user asks Claude Code about their Distribewt agent, its posts or its queue, or to make, approve or schedule app slideshows or carousels."
 ---
 
 # Distribewt TikTok and Instagram slideshows
