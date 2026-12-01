@@ -17,7 +17,7 @@ This repository is the public companion for the hosted Distribewt MCP server and
 1. Connect Claude Code to the hosted MCP server:
 
 ```bash
-claude mcp add --transport http distribewt https://mcp.distribewt.com
+claude mcp add --scope user --transport http distribewt https://mcp.distribewt.com
 ```
 
 2. Run `/mcp`, pick **distribewt**, choose **Authenticate**, sign in in the browser and click **Allow**.

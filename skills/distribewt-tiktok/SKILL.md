@@ -17,7 +17,7 @@ Distribewt runs a marketing agent in its own cloud. It researches, writes, build
 ## Connect
 
 ```bash
-claude mcp add --transport http distribewt https://mcp.distribewt.com
+claude mcp add --scope user --transport http distribewt https://mcp.distribewt.com
 ```
 
 Then run /mcp, pick distribewt, choose Authenticate, sign in in the browser and click Allow. On a paid plan you can instead add --header "Authorization: Bearer dwk_your_key" to the command.
