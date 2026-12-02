@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AbdiAreys/distribewt",
+  "title": "Distribewt",
+  "description": "Hosted AI marketing agent for apps and websites. Posts to TikTok, Instagram, Facebook and Bluesky.",
+  "repository": {
+    "url": "https://github.com/AbdiAreys/distribewt-mcp",
+    "source": "github",
+    "id": "1469495558"
+  },
+  "version": "0.2.0",
+  "websiteUrl": "https://distribewt.com/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.distribewt.com"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "com.distribewt": {
+        "productUrl": "https://distribewt.com",
+        "mcpGuideUrl": "https://distribewt.com/mcp/",
+        "companionRepositoryUrl": "https://github.com/AbdiAreys/distribewt-mcp",
+        "supportedApps": [
+          "iPhone apps",
+          "Android apps",
+          "websites"
+        ],
+        "postingPlatforms": [
+          "TikTok",
+          "Instagram",
+          "Facebook",
+          "Bluesky"
+        ],
+        "authentication": {
+          "oauth": "Browser sign-in on every plan, including the free Trial",
+          "bearerKey": "Optional revocable dwk_ workspace key on paid plans"
+        },
+        "toolCount": 41
+      }
+    }
+  }
+}
