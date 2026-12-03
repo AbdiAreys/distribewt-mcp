@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.AbdiAreys/distribewt",
   "title": "Distribewt",
-  "description": "Hosted AI marketing agent for apps and websites. Posts to TikTok, Instagram, Facebook and Bluesky.",
+  "description": "The $9/mo autonomous marketing agent for apps and websites using real screenshots.",
   "repository": {
     "url": "https://github.com/AbdiAreys/distribewt-mcp",
     "source": "github",
     "id": "1469495558"
   },
-  "version": "0.2.0",
+  "version": "0.2.1",
   "websiteUrl": "https://distribewt.com/mcp/",
   "remotes": [
     {
@@ -37,7 +37,60 @@
           "oauth": "Browser sign-in on every plan, including the free Trial",
           "bearerKey": "Optional revocable dwk_ workspace key on paid plans"
         },
-        "toolCount": 41
+        "toolCount": 41,
+        "positioning": "The $9/month autonomous app-marketing agent after a $0 no-card Trial; same full cloud agent on every plan",
+        "pricing": {
+          "trial": {
+            "approvedSlideshows": "3 free samples",
+            "apps": 1,
+            "wakeUps": "once a day",
+            "accountsPerApp": "up to 2",
+            "viralFormatRecreationsPerMonth": 0,
+            "cardRequired": false,
+            "monthlyUsd": 0
+          },
+          "starter": {
+            "monthlyUsd": 9,
+            "yearlyUsd": 90,
+            "approvedSlideshowsPerMonth": 30,
+            "effectiveCostAtFullUseUsd": 0.3,
+            "apps": 1,
+            "wakeUps": "once a day",
+            "accountsPerApp": "up to 2",
+            "viralFormatRecreationsPerMonth": 0
+          },
+          "pro": {
+            "monthlyUsd": 39,
+            "yearlyUsd": 390,
+            "approvedSlideshowsPerMonth": 100,
+            "effectiveCostAtFullUseUsd": 0.39,
+            "apps": 3,
+            "wakeUps": "twice a day per app",
+            "accountsPerApp": "up to 3",
+            "viralFormatRecreationsPerMonth": 2
+          },
+          "agency": {
+            "monthlyUsd": 149,
+            "yearlyUsd": 1490,
+            "approvedSlideshowsPerMonth": 300,
+            "effectiveCostAtFullUseUsd": 0.5,
+            "apps": 15,
+            "agentActiveApps": 5,
+            "wakeUps": "twice a day per active app",
+            "accountsPerApp": "up to 6",
+            "viralFormatRecreationsPerMonth": 6
+          },
+          "topUp": "25 extra approved slideshows for $10; never expire",
+          "billing": "Yearly is 10x monthly (2 months free); monthly slideshow allowance is granted every month all year",
+          "promoCodes": "Disabled on the $9 Starter plan; apply only to Pro and Agency",
+          "counting": "A slideshow counts only when approved; first 3 redos of each slideshow are free"
+        },
+        "autonomyModes": [
+          "approve-each",
+          "approve-plan",
+          "auto-veto",
+          "full autonomous autopilot"
+        ]
       }
     }
   }
