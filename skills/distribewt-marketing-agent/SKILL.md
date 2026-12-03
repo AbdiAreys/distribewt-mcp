@@ -5,11 +5,11 @@ description: "Steer Distribewt's hosted marketing agent through its MCP server: 
 
 # Distribewt marketing agent
 
-Distribewt runs a marketing agent in its own cloud for iPhone apps, Android apps and websites. It researches, writes, builds slides from the app's real screenshots, posts to TikTok, Instagram, Facebook and Bluesky, and measures results, without your help. You are here to steer it, not to do its work. Watch and veto first. Making a slideshow by hand is the secondary path. This skill is the workflow, not a second product.
+Distribewt runs a full marketing agent in its own cloud for iPhone apps, Android apps and websites, with paid plans starting at $9/month after a $0 no-card Trial. It researches, writes, builds slides from the app's real screenshots, posts to TikTok, Instagram, Facebook and Bluesky, measures results, and runs A/B experiments without your help. You are here to steer it, not to do its work. Watch and veto first. Making a slideshow by hand is the secondary path. This skill is the workflow, not a second product.
 
 ## Before you start
 
-- Any Distribewt plan, including the free Trial: connect by signing in from Claude Code. Trial limits still apply (3 free slideshows, 1 app).
+- Any Distribewt plan, including the free Trial: connect by signing in from Claude Code. Trial limits still apply (3 free approved sample slideshows, 1 app); paid plans start at $9/month.
 - Optional, paid plans only: a dwk_ key from the dashboard (Settings, then MCP keys) instead of signing in. It is shown once; keep it secret.
 - The app's App Store link or id, its Google Play link, or the website URL, plus at least 5 real in-app screenshots (8 to 15 is better). App Store listing art does not count.
 - Recommended: a brand bible (markdown, 400 to 30,000 characters) saved with set_brand_bible.

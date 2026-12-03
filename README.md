@@ -1,13 +1,13 @@
 # Distribewt MCP server and Claude Code skill
 
-> Hosted AI marketing agent for iPhone apps, Android apps, and websites. Researches your niche, builds slideshows from real screenshots in your brand voice, and posts to TikTok, Instagram, Facebook, and Bluesky. Steer it from Claude Code, Claude Desktop, Cursor, or any Streamable HTTP MCP client.
+> The $9/month autonomous app-marketing agent for iPhone apps, Android apps, and websites, after a $0 no-card Trial. It researches your niche, builds slideshows from real screenshots in your brand voice, posts to TikTok, Instagram, Facebook, and Bluesky, measures performance, and runs A/B experiments in the cloud. Steer it from Claude Code, Claude Desktop, Cursor, or any Streamable HTTP MCP client.
 
 This repository is the public companion for the hosted Distribewt MCP server and the installable Claude Code skill. The product implementation is not in this repository.
 
 - Website: https://distribewt.com
 - MCP endpoint: `https://mcp.distribewt.com`
 - Transport: MCP Streamable HTTP, stateless
-- Access: OAuth browser sign-in on every plan, including the free Trial; revocable `dwk_` bearer keys on paid plans
+- Access: OAuth browser sign-in on every plan, including the free Trial; revocable `dwk_` bearer keys on paid plans starting at $9/month
 - MCP guide: https://distribewt.com/mcp/
 - TikTok and Instagram MCP workflow: https://distribewt.com/mcp/tiktok/
 - Claude Code skill page: https://distribewt.com/skills/claude-code/tiktok/
@@ -44,7 +44,7 @@ For one project only, copy it into that project's `.claude/skills/distribewt-mar
 - An App Store link or id, a Google Play link, or a website URL.
 - At least 5 real in-app screenshots; 8 to 15 is better. App Store listing art does not count.
 - Recommended: a brand bible saved with `set_brand_bible`.
-- A Distribewt plan. The free Trial is $0, includes 3 slideshows and 1 app, and needs no card.
+- A Distribewt plan. The free Trial is $0, includes 3 free sample slideshows and 1 app, and needs no card. Paid plans start at $9/month.
 
 ## What the MCP server does
 
@@ -62,12 +62,18 @@ It also provides a `weekly_batch` prompt and a `distribewt://posts/{postId}/slid
 
 ## Plans
 
-| Plan | Price |
-| --- | ---: |
-| Trial | $0, 3 slideshows, no card |
-| Starter | $19/month |
-| Pro | $69/month |
-| Agency | $199/month |
+Every plan runs the same full cloud agent: weekly niche research, A/B experiments, 2h/24h/72h performance measurement, RevenueCat install estimates, and MCP access. Plans scale volume, apps, accounts, wake-ups, and viral format recreations.
+
+| Plan | Monthly | Yearly (2 months free) | Approved slideshows / month | Apps | Wake-ups | Accounts / app | Viral format recreations |
+| --- | ---: | ---: | ---: | --- | --- | --- | ---: |
+| Trial | $0, no card | — | 3 free samples | 1 | Once a day | Up to 2 | 0 |
+| Starter | $9 | $90/year (~$8/month) | 30 | 1 | Once a day | Up to 2 | 0 |
+| Pro | $39 | $390/year (~$33/month) | 100 | 3 | Twice a day per app | Up to 3 | 2/month |
+| Agency | $149 | $1,490/year (~$125/month) | 300 | 15 (agent active on 5) | Twice a day per active app | Up to 6 | 6/month |
+
+A slideshow counts only when approved, not when drafted; the first 3 redos of each slideshow are free. Top-ups are 25 extra approved slideshows for $10 and never expire. Promotion codes are disabled on the $9 Starter plan and apply only to Pro and Agency. There is no first-month 50% offer.
+
+Autonomy modes are approve-each, approve-plan, auto-veto, or full autonomous autopilot. Paid plans include all four; Trial includes approve-each and autonomous.
 
 ## Supported apps and posting platforms
 
